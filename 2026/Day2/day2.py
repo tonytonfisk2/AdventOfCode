@@ -45,8 +45,8 @@ def day2_2():
     print(countPattern)
 
     for i in range(len(pattern)):
-        ans += countPattern[pattern[i]] * 6 - len(pattern) - 1
-    print(ans)
+        ans += countPattern[pattern[i]] * 6
+    print(ans - (len(pattern) - 1))
 
 
 day2_2()
